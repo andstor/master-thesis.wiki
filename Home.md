@@ -11,12 +11,12 @@ Supervisor: **Jingyue Li** - associate professor at NTNU
 * **[Literature review](Literature-review)** 📚
 * **[Dataset](https://github.com/andstor/smart-contracts)** 🗄️ 
   1. [Scraping](https://github.com/andstor/smart-contract-downloader) 💾 
-  2. [Filtering](data-filtering) 🔍
-  3. [Labeling](data-labeling) 🏷️ 
-* **[Code comments](code-comments)** 💬 
-  1. [Extraction](comments-extraction) ⛏️ 
-  1. [Clustering](comments-clustering) 🎯 
-* **[Model](model)** 🧠
-  1. [Training](model-training) 🚂
-  2. [Evaluation](model-evaluation) 📊 
+  2. [Filtering](Data-filtering) 🔍
+  3. [Labeling](Data-labeling) 🏷️ 
+* **[Code comments](Code-comments)** 💬 
+  1. [Extraction](Comment-extraction) ⛏️ 
+  1. [Clustering](Comment-clustering) 🎯 
+* **[Transformer model](Transformer-model)** 🧠
+  1. [Training](Model-training) 🚂
+  2. [Evaluation](Model-evaluation) 📊 
 
